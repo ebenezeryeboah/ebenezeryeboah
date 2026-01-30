@@ -1,4 +1,4 @@
-Hi, I'm **Ebenezer Yeboah**, a passionate Web Developer and Data & Business Analyst and aspiring Financial Engineer based in Ghana.
+Hi, I'm **Ebenezer Yeboah**, a passionate Tutor, Web Developer and Data & Business Analyst and aspiring Financial Engineer based in Ghana.
 
 ---
 
