@@ -4,7 +4,7 @@ Hi, I'm **Ebenezer Yeboah**, a passionate Tutor, Web Developer and Data & Busine
 
 ## 🔧 Technologies & Tools
 
-- **Languages:** HTML, CSS, JavaScript
+- **Languages:** JavaScript, Python
 - **Frameworks & Libraries:** React (v19), Tailwind CSS, Vite
 - **Design:** Adobe Photoshop, Adobe Lightroom, Adobe Premiere Pro
 - **Analytics & Data Science:** Python, Excel, Power BI, SQL
